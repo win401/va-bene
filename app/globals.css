@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #F5ECD7;
+  --color-espresso: #3B1F14;
+  --color-red: #C0392B;
+  --color-green: #4A7C59;
+  --color-cream-dark: #EAD9BC;
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-dm-sans);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: auto; /* Lenis handles this */
+}
+
+body {
+  background-color: #F5ECD7;
+  color: #3B1F14;
+  font-family: var(--font-dm-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #C0392B;
+  color: #F5ECD7;
+}
